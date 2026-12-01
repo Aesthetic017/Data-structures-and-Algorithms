@@ -26,4 +26,3 @@ if __name__ == "__main__":
     print(move_zeroes([0, 0, 1]))           # [1, 0, 0]
     print(move_zeroes([1, 2, 3]))           # [1, 2, 3] (no zeroes)
     print(move_zeroes([0, 0, 0]))           # [0, 0, 0]
-    print(move_zeroes([4, 0, 5, 0, 6, 0]))  # [4, 5, 6, 0, 0, 0]
